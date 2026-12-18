@@ -1,0 +1,12 @@
+{
+    // Code Runner's "Run Code" button normally compiles only the open file, which fails
+    // for a multi-file project. These settings make it build all of Linkup and run it
+    // in the terminal (so you can type into the menus).
+    "code-runner.runInTerminal": true,
+    "code-runner.saveAllFilesBeforeRun": true,
+    "code-runner.executorMap": {
+        "cpp": "cd \"$workspaceRoot\"; & 'C:/msys64/ucrt64/bin/g++.exe' -std=c++17 -g -O0 -Wall -static -o linkup.exe main.cpp src/App.cpp src/BST.cpp src/Graph.cpp src/HashMap.cpp src/PostList.cpp src/SocialNetwork.cpp src/Storage.cpp src/Utils.cpp; if ($?) { .\\linkup.exe }"
+    },
+    "terminal.integrated.defaultProfile.windows": "PowerShell",
+    "files.associations": { "*.h": "cpp" }
+}

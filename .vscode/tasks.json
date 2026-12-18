@@ -1,0 +1,64 @@
+{
+    // Ctrl+Shift+B          -> Build Linkup
+    // Terminal > Run Task   -> Run Linkup / Run benchmark
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Linkup",
+            "type": "process",
+            "command": "C:/msys64/ucrt64/bin/g++.exe",
+            "args": [
+                "-std=c++17", "-g", "-O0", "-Wall", "-static",
+                "-o", "${workspaceFolder}/linkup.exe",
+                "main.cpp",
+                "src/App.cpp", "src/BST.cpp", "src/Graph.cpp", "src/HashMap.cpp",
+                "src/PostList.cpp", "src/SocialNetwork.cpp", "src/Storage.cpp", "src/Utils.cpp"
+            ],
+            "options": { "cwd": "${workspaceFolder}" },
+            "problemMatcher": ["$gcc"],
+            "group": { "kind": "build", "isDefault": true },
+            "presentation": { "reveal": "silent", "clear": true }
+        },
+        {
+            "label": "Run Linkup",
+            "type": "process",
+            "command": "${workspaceFolder}/linkup.exe",
+            "options": { "cwd": "${workspaceFolder}" },
+            "dependsOn": "Build Linkup",
+            "problemMatcher": [],
+            "presentation": { "reveal": "always", "focus": true, "panel": "dedicated", "clear": true }
+        },
+        {
+            "label": "Demo: tour of all features",
+            "type": "process",
+            "command": "powershell.exe",
+            "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}/demo/run_demo.ps1"],
+            "options": { "cwd": "${workspaceFolder}" },
+            "dependsOn": "Build Linkup",
+            "problemMatcher": [],
+            "presentation": { "reveal": "always", "focus": true, "panel": "dedicated", "clear": true }
+        },
+        {
+            "label": "Build benchmark",
+            "type": "process",
+            "command": "C:/msys64/ucrt64/bin/g++.exe",
+            "args": [
+                "-std=c++17", "-O2", "-Wall", "-static",
+                "-o", "${workspaceFolder}/benchmark.exe",
+                "benchmark.cpp", "src/Graph.cpp", "src/HashMap.cpp", "src/BST.cpp"
+            ],
+            "options": { "cwd": "${workspaceFolder}" },
+            "problemMatcher": ["$gcc"],
+            "presentation": { "reveal": "silent" }
+        },
+        {
+            "label": "Run benchmark",
+            "type": "process",
+            "command": "${workspaceFolder}/benchmark.exe",
+            "options": { "cwd": "${workspaceFolder}" },
+            "dependsOn": "Build benchmark",
+            "problemMatcher": [],
+            "presentation": { "reveal": "always", "focus": true, "panel": "dedicated", "clear": true }
+        }
+    ]
+}
