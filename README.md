@@ -41,7 +41,7 @@ timestamps.
 
 **Optional data folder:** `linkup.exe myfolder` uses `myfolder` instead of `data`.
 
-## Demo script for the viva (about 5 minutes)
+## Demo walkthrough (about 5 minutes)
 
 1. Log in as `ali`. The welcome line shows unread messages and pending requests (F7 Req 3).
 2. **2 Friend requests inbox:** accept Hina's (the oldest, at the front of the queue) and decline Bilal's (F2).
@@ -99,6 +99,3 @@ src/
   App.h/.cpp          text menus
   Utils.h/.cpp        password hash, time parsing, input helpers
 ```
-
-See `VIVA_NOTES.md` for the explanation of every structure, the complexity table, and
-likely viva questions.
