@@ -1,0 +1,22 @@
+LINKUP - CS214 Social Networking App
+====================================
+
+RUN IT
+  Double-click  linkup.exe   (already built, works on any Windows PC)
+
+  Logins:  admin / admin123        (fixed admin account)
+           ali, mohid, sara, ahmed, fatima, bilal, ayesha, usman,
+           hina, zain, omar, maryam  / pass123
+
+SEE EVERY FEATURE AUTOMATICALLY
+  Open the folder in VS Code -> Terminal -> Run Task -> "Demo: tour of all features"
+
+REBUILD FROM SOURCE (needs MinGW g++, e.g. MSYS2)
+  Double-click  build.bat
+
+MORE
+  README.md             - full instructions
+  benchmark.exe         - timing tests of the algorithms
+
+RESET THE DATA
+  Delete the "data" folder; the next run creates fresh demo data.

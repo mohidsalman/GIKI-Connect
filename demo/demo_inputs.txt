@@ -1,0 +1,106 @@
+# F1 REGISTRATION: try to register 'ali' again - the hash map rejects the duplicate username
+1
+ali
+# F1 REGISTRATION: create a brand-new account (only a hash of the password is stored)
+1
+zara
+Zara Ahmed
+zara123
+# F1 LOGIN: a wrong password is rejected
+2
+ali
+wrongpass
+# F1 LOGIN: log in as ali - the welcome line shows unread messages and pending requests
+2
+ali
+pass123
+# F2 FRIENDS: ali's friends in A-Z order (insertion sort on the adjacency list)
+3
+# F2 REQUESTS: requests leave a queue oldest-first - accept Hina, then decline Bilal
+2
+a
+d
+# F2 FRIENDS: Hina is now a friend (a new edge in the graph)
+3
+# F3 SUGGESTIONS: friends-of-friends ranked by mutual friends - then send Fatima a request
+6
+fatima
+# F3 DEGREES OF SEPARATION: BFS finds the shortest chain from ali to usman
+7
+ali
+usman
+# F3 DEGREES OF SEPARATION: ali and maryam are in different friend groups
+7
+ali
+maryam
+# F6 SEARCH: exact search in the binary search tree (note the step count)
+8
+sara
+8
+nobody
+# F6 LIST: every user A-Z by recursive in-order traversal of the tree
+9
+# F4 NEW POST: goes to the head of ali's doubly linked list
+10
+Live demo of Linkup for the CS214 viva!
+# F4 MY POSTS: walk the doubly linked list - older, older, newer - then delete that post
+11
+n
+n
+p
+d
+b
+# F4 UNDO: pop the undo stack to restore the deleted post
+12
+# F5 NEWS FEED: posts from ali and friends, merge-sorted newest first, 10 per page - next page, previous page
+13
+n
+p
+# F5 JUMP: binary search for the first post before {{JUMP_DATE}} (6 days ago)
+j
+{{JUMP_DATE}}
+b
+# F7 MESSAGES: only friends can be messaged - maryam is not a friend
+14
+maryam
+hello?
+# F7 MESSAGES: message a friend - it joins the rear of mohid's inbox queue
+14
+mohid
+See you at the viva!
+# F7 INBOX: read the oldest message first, then the rest
+15
+n
+a
+# F7 HISTORY: messages already read
+16
+# Log out - everything is saved to the data files
+0
+# F7: log in as mohid - ali's message is waiting in the inbox queue
+2
+mohid
+pass123
+15
+a
+0
+# F8 ADMIN: log in with the fixed admin account
+2
+admin
+admin123
+# F8 FRIEND GROUPS: DFS counts the separate groups in the graph
+5
+# F8 STATS: users, friendships, hash map buckets, tree height
+7
+# F8 DELETE USER: remove zain with all their friendships and posts
+3
+zain
+y
+# F8 FRIEND GROUPS: deleting zain split a group, so DFS now finds one more
+5
+# F8 DELETE POST: the admin can delete anyone's post
+4
+bilal
+6
+0
+# Exit - data saved
+0
